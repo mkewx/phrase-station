@@ -2256,6 +2256,67 @@ $("exportDataBtn").onclick=exportData;
 $("importDataBtn").onclick=function(){$("fileInput").click();};
 $("fileInput").onchange=function(e){if(e.target.files[0])importData(e.target.files[0]);e.target.value="";};
 
+/* ---------- Sketch links (from the iPhone widget) ----------
+   #sketch=1;cat=saw;style=2;bpm=128;sec=A;chords=9-min,9-min,5-maj,7-dom7
+   See docs/sketch-link.md. Every part is optional; bad parts are ignored.
+   Never starts playback on its own. */
+function parseSketch(hash){
+  const h=String(hash||"").replace(/^#/,"");
+  if(h.indexOf("sketch=")!==0)return null;
+  const o={};
+  h.split(";").forEach(function(p){
+    const i=p.indexOf("=");
+    if(i>0)o[decodeURIComponent(p.slice(0,i)).trim()]=decodeURIComponent(p.slice(i+1)).trim();
+  });
+  const sk={};
+  if(o.cat&&STYLES[o.cat])sk.cat=o.cat;
+  const cat=sk.cat||styleKey;
+  const n=STYLES[cat].subs?STYLES[cat].subs.length:1;
+  if(/^\d+$/.test(o.style||"")&&+o.style<n)sk.style=+o.style;
+  if(/^\d+$/.test(o.bpm||"")&&+o.bpm>=40&&+o.bpm<=240)sk.bpm=+o.bpm;
+  if(o.sec&&SECTION_ORDER.indexOf(o.sec)>=0)sk.sec=o.sec;
+  if(o.chords){
+    const list=[];
+    o.chords.split(",").forEach(function(c){
+      const m=/^(\d{1,2})-([a-z0-9]+)$/.exec(c.trim());
+      if(m&&+m[1]<12&&CHORD_TYPES[m[2]]&&list.length<32)list.push({root:+m[1],type:m[2]});
+    });
+    if(list.length)sk.chords=list;
+  }
+  return sk;
+}
+function applySketch(hash){
+  const sk=parseSketch(hash);
+  if(!sk)return false;
+  if(playing)stop();
+  pushUndo();
+  if(sk.cat)styleKey=sk.cat;
+  if(sk.cat||sk.style!=null)subIdx=sk.style||0;
+  const sub=activeStyle(styleKey,subIdx);
+  chords=sk.chords?sk.chords:cloneChords(sub.defaultChords);
+  bpm=sk.bpm||sub.bpm;
+  if(sk.sec){selSection=sk.sec;ST.section=sk.sec;}
+  ST.step=0;ST.chordBar=0;
+  $("tempoSlider").value=Math.max(70,Math.min(150,bpm));
+  if(typeof Tone!=="undefined")Tone.Transport.bpm.value=bpm;
+  vseed=rollSeed();
+  if(A)applyPatch(styleKey,subIdx);
+  try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+  persistWorkspace();
+  return true;
+}
+function sketchMsg(){
+  const s=STYLES[styleKey], sub=s.subs&&s.subs[subIdx];
+  return "Sketch opened: "+s.name+(sub&&sub.name?" / "+sub.name:"")+", "
+    +chords.length+(chords.length===1?" bar":" bars")+". Press play.";
+}
+window.addEventListener("hashchange",function(){
+  if(applySketch(location.hash)){
+    buildChordGrid(); refreshUI();
+    setStat(sketchMsg());
+  }
+});
+
 /* ---------- Boot ---------- */
 if(typeof Tone==="undefined"){
   setStat("Tone.js failed to load from CDN \u2014 check connection and reload.",true);
@@ -2279,8 +2340,11 @@ if(typeof Tone==="undefined"){
       }
     }catch(e){}
     $("tempoSlider").value=bpm;
+    const fromSketch=applySketch(location.hash);
     buildUI(); renderLibrary(); renderSong(); refreshUI();
-    setStat("Storage: "+backendName);
+    setStat(fromSketch
+      ?sketchMsg()
+      :"Storage: "+backendName);
   })();
 }
 </script>

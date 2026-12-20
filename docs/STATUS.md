@@ -2,6 +2,8 @@
 
 Last updated 14 November 2026, build v24. 21 categories, 112 styles.
 
+20 December 2026: moved to GitHub (mkewx/phrase-station). Live at https://mkewx.github.io/phrase-station/, republished on every push to `main`. Phrase Station now opens sketch links from the iPhone widget (docs/sketch-link.md). Tested in headless Chrome; not yet tested from the widget on Jason's phone.
+
 ## Where each category stands
 
 **A. Re-authored by hand to plot tracks, C64 instruments hand-picked**
