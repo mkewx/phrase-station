@@ -1,0 +1,183 @@
+{
+  "_about": "SID instrument per style for the C64 build. Names refer to presets below. picked:true = chosen by hand for the plot track; otherwise it is a leftover from an old mechanical rotation and should be re-picked when that category is re-authored.",
+  "presets": {
+    "TIGHT KIT": [128, 8, 0, 8],
+    "ROOM KIT": [128, 24, 16, 8],
+    "SOFT KIT": [128, 56, 48, 8],
+    "CLICK KIT": [128, 4, 0, 8],
+    "PULSE BASS": [64, 8, 166, 6],
+    "SAW BASS": [32, 8, 167, 8],
+    "SUB ROUND": [16, 24, 201, 8],
+    "ACID BASS": [64, 6, 149, 2],
+    "PLUCK BASS": [32, 4, 134, 8],
+    "WARM PAD": [32, 72, 185, 8],
+    "GLASS PAD": [16, 120, 203, 8],
+    "STAB": [64, 9, 168, 10],
+    "STRINGS": [32, 40, 184, 8],
+    "AIR PAD": [16, 136, 219, 8],
+    "SAW LEAD": [32, 24, 201, 8],
+    "PULSE LEAD": [64, 24, 201, 6],
+    "SOFT TRI": [16, 40, 184, 8],
+    "PLUCK ARP": [64, 5, 164, 4],
+    "BELL TONE": [16, 8, 166, 8],
+    "SMOOTH": [32, 56, 201, 8]
+  },
+  "pools": {"kit": ["TIGHT KIT", "ROOM KIT", "SOFT KIT", "CLICK KIT"], "bass": ["PULSE BASS", "SAW BASS", "SUB ROUND", "ACID BASS", "PLUCK BASS"], "pad": ["WARM PAD", "GLASS PAD", "STAB", "STRINGS", "AIR PAD"], "lead": ["SAW LEAD", "PULSE LEAD", "SOFT TRI", "PLUCK ARP", "BELL TONE", "SMOOTH"]},
+  "dirs": {"pop": "POP", "ind": "MACHINE", "italo": "ITALO", "folk": "HYPRSPCE", "saw": "SAW", "rnb": "QUIETSTM", "electro": "ELECTRO", "indie": "INDIE", "piano": "PIANO", "house": "HOUSE", "swedish": "SWEDISH", "newage": "NEWAGE", "disco": "DISCO", "brit": "BRITPOP", "romantic": "ROMANTIC", "hair": "HAIRMTL", "esynth": "EARLYSYN", "urban": "URBAN", "country": "COUNTRY", "psych": "PSYCH", "freestyle": "FREESTYL"},
+  "styles": {
+    "pop": [
+      {"style": "TEARIN UP", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "SAW LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "BABY ONE MORE", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "BELL TONE", "picked": true},
+      {"style": "GIMME MORE", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "STAB", "pad": "GLASS PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "THREE", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "PLUCK ARP", "arp": "PULSE LEAD", "picked": true},
+      {"style": "LIGHTS GO OUT", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "SOFT TRI", "picked": true},
+      {"style": "THAT WAY", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "STRINGS", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "BELL TONE", "picked": true}
+    ],
+    "ind": [
+      {"style": "CLOSER GROOVE", "kit": "CLICK KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "FIRESTARTER", "kit": "TIGHT KIT", "bass": "SAW BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "PULSE LEAD", "picked": true},
+      {"style": "DU HAST STOMP", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "SMOOTH", "picked": true},
+      {"style": "BREATHE", "kit": "TIGHT KIT", "bass": "SUB ROUND", "chord": "STAB", "pad": "GLASS PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "PIG MARCH", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STAB", "pad": "AIR PAD", "lead": "SAW LEAD", "arp": "PULSE LEAD", "picked": true},
+      {"style": "STITCHES", "kit": "ROOM KIT", "bass": "PULSE BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "SOFT TRI", "picked": true}
+    ],
+    "italo": [
+      {"style": "TARZAN BOY", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "BOLERO DRAMA", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "GLASS PAD", "lead": "SAW LEAD", "arp": "BELL TONE", "picked": true},
+      {"style": "VAMOS PLAYA", "kit": "CLICK KIT", "bass": "PLUCK BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "DOLCE VITA", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "SMOOTH", "arp": "SOFT TRI", "picked": true},
+      {"style": "LADY OF ICE", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "GLASS PAD", "pad": "AIR PAD", "lead": "BELL TONE", "arp": "SOFT TRI", "picked": true}
+    ],
+    "folk": [
+      {"style": "UNEVENTFUL", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "STRINGS", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "BELL TONE", "picked": true},
+      {"style": "PAY NO MIND", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "SOFT TRI", "picked": true},
+      {"style": "HELL YES", "kit": "CLICK KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "THE SWAGGA", "kit": "ROOM KIT", "bass": "SUB ROUND", "chord": "STAB", "pad": "WARM PAD", "lead": "BELL TONE", "arp": "SOFT TRI", "picked": true},
+      {"style": "TAKE MANHATTAN", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "PLUCK ARP", "arp": "PULSE LEAD", "picked": true}
+    ],
+    "saw": [
+      {"style": "TOGETHER FOREVER", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP", "picked": true},
+      {"style": "SPIN ME ROUND", "kit": "CLICK KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "SAW LEAD", "arp": "PULSE LEAD", "picked": true},
+      {"style": "WHATEVER I DO", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "PLUCK ARP", "arp": "BELL TONE", "picked": true},
+      {"style": "NUMBER ONE", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "SOFT TRI", "picked": true},
+      {"style": "VENUS STOMP", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "PULSE LEAD", "picked": true},
+      {"style": "SO LUCKY", "kit": "TIGHT KIT", "bass": "PLUCK BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "BELL TONE", "arp": "PLUCK ARP", "picked": true}
+    ],
+    "rnb": [
+      {"style": "SEXUAL HEALING", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "GLASS PAD", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "BELL TONE", "picked": true},
+      {"style": "NITE AND DAY", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "PLUCK ARP", "picked": true},
+      {"style": "WHIP APPEAL", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SOFT TRI", "arp": "BELL TONE", "picked": true},
+      {"style": "DONT GO GIRL", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "STRINGS", "pad": "AIR PAD", "lead": "BELL TONE", "arp": "SOFT TRI", "picked": true},
+      {"style": "MOMENTS IN LOVE", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "GLASS PAD", "lead": "SOFT TRI", "arp": "BELL TONE", "picked": true},
+      {"style": "TENDER LOVE", "kit": "SOFT KIT", "bass": "SAW BASS", "chord": "GLASS PAD", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "SOFT TRI", "picked": true}
+    ],
+    "electro": [
+      {"style": "MANEATER STOMP", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "GIMME BUZZ", "kit": "SOFT KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "STAB", "lead": "PULSE LEAD", "arp": "BELL TONE"},
+      {"style": "APOLOGIZE KEYS", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "AIR PAD", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "SAW LEAD"},
+      {"style": "TIKTOK FLOOR", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "WARM PAD", "pad": "GLASS PAD", "lead": "PLUCK ARP", "arp": "SMOOTH"},
+      {"style": "ET STOMP", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "GLASS PAD", "pad": "STRINGS", "lead": "BELL TONE", "arp": "PULSE LEAD"}
+    ],
+    "indie": [
+      {"style": "WASHING MACHIN", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "GOODBYE ALBERT", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "STAB", "lead": "PULSE LEAD", "arp": "BELL TONE"},
+      {"style": "HAPPY DICTATOR", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "SAW LEAD"},
+      {"style": "BITTERSWEET", "kit": "SOFT KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "GLASS PAD", "lead": "PLUCK ARP", "arp": "SMOOTH"},
+      {"style": "WRONG", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "BELL TONE", "arp": "PULSE LEAD"},
+      {"style": "RIDE LONESOME", "kit": "TIGHT KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "PLUCK ARP"}
+    ],
+    "piano": [
+      {"style": "MIDNIGHT COMP", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "GLASS PAD", "pad": "AIR PAD", "lead": "BELL TONE", "arp": "SAW LEAD"},
+      {"style": "BALLAD NOCTURN", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "SMOOTH", "arp": "SOFT TRI"},
+      {"style": "UPTOWN POP", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "STRINGS", "lead": "SAW LEAD", "arp": "BELL TONE"},
+      {"style": "WALTZ IN FOUR", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "AIR PAD", "pad": "WARM PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP"}
+    ],
+    "house": [
+      {"style": "FREESTYLE FALL", "kit": "CLICK KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP"},
+      {"style": "SLIPPY BREAK", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "STAB", "lead": "SOFT TRI", "arp": "SMOOTH"},
+      {"style": "SO HARD", "kit": "SOFT KIT", "bass": "PULSE BASS", "chord": "AIR PAD", "pad": "AIR PAD", "lead": "PLUCK ARP", "arp": "PULSE LEAD"},
+      {"style": "CHORUS BLEEP", "kit": "TIGHT KIT", "bass": "SAW BASS", "chord": "WARM PAD", "pad": "GLASS PAD", "lead": "BELL TONE", "arp": "SAW LEAD"},
+      {"style": "SILENT MORNING", "kit": "ROOM KIT", "bass": "SUB ROUND", "chord": "GLASS PAD", "pad": "STRINGS", "lead": "SMOOTH", "arp": "SOFT TRI"},
+      {"style": "HIP HOUSE GET", "kit": "SOFT KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "BELL TONE"}
+    ],
+    "swedish": [
+      {"style": "SIGN ENGINE", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "ALL SHE WANTS", "kit": "SOFT KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "STAB", "lead": "PULSE LEAD", "arp": "BELL TONE"},
+      {"style": "DANGER RUN", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "SAW LEAD"},
+      {"style": "HAPPY NATION C", "kit": "ROOM KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "GLASS PAD", "lead": "PLUCK ARP", "arp": "SMOOTH"}
+    ],
+    "newage": [
+      {"style": "ORINOCO SAIL", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "AIR PAD", "lead": "BELL TONE", "arp": "SAW LEAD"},
+      {"style": "ONLY TIME STIL", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "GLASS PAD", "lead": "SMOOTH", "arp": "SOFT TRI"},
+      {"style": "SADENESS BREAK", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "STRINGS", "lead": "SAW LEAD", "arp": "BELL TONE"},
+      {"style": "INNOCENCE CHAN", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "PULSE LEAD", "arp": "PLUCK ARP"}
+    ],
+    "disco": [
+      {"style": "LOVE PULSE", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "ETERNITY DRIVE", "kit": "SOFT KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "PULSE LEAD", "arp": "BELL TONE"},
+      {"style": "WEAR IT OUT", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "STAB", "lead": "SOFT TRI", "arp": "SAW LEAD"},
+      {"style": "STAY ALIVE STR", "kit": "ROOM KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "AIR PAD", "lead": "PLUCK ARP", "arp": "SMOOTH"},
+      {"style": "MORE STRINGS", "kit": "SOFT KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "GLASS PAD", "lead": "BELL TONE", "arp": "PULSE LEAD"},
+      {"style": "MUNICH MACHINE", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "SMOOTH", "arp": "PLUCK ARP"}
+    ],
+    "brit": [
+      {"style": "PARK BOUNCE", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "PULSE LEAD"},
+      {"style": "GIRLS BOYS PUL", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "STAB", "lead": "SAW LEAD", "arp": "PLUCK ARP"},
+      {"style": "TOMORROW ANTHE", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "AIR PAD", "lead": "PULSE LEAD", "arp": "SMOOTH"},
+      {"style": "LAZY BRASS", "kit": "SOFT KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "GLASS PAD", "lead": "SOFT TRI", "arp": "BELL TONE"},
+      {"style": "THIS LOW", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "PLUCK ARP", "arp": "SAW LEAD"},
+      {"style": "BEETLE SWING", "kit": "TIGHT KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "BELL TONE", "arp": "SOFT TRI"}
+    ],
+    "romantic": [
+      {"style": "REFLEX FUNK", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "TRUE BALLAD", "kit": "SOFT KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "STRINGS", "lead": "PULSE LEAD", "arp": "BELL TONE"},
+      {"style": "LONG STORY", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "WARM PAD", "lead": "SOFT TRI", "arp": "SAW LEAD"},
+      {"style": "NEW MOON", "kit": "ROOM KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "STAB", "lead": "PLUCK ARP", "arp": "SMOOTH"},
+      {"style": "NEW SONG BOP", "kit": "SOFT KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "AIR PAD", "lead": "BELL TONE", "arp": "PULSE LEAD"},
+      {"style": "HUNGRY DRIVE", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "SMOOTH", "arp": "PLUCK ARP"}
+    ],
+    "hair": [
+      {"style": "PHOTO STOMP", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "ROCK AGES", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "STAB", "lead": "PULSE LEAD", "arp": "BELL TONE"},
+      {"style": "WHAT IT TAKES", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "SAW LEAD"},
+      {"style": "LOVE BITES", "kit": "SOFT KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "GLASS PAD", "lead": "PLUCK ARP", "arp": "SMOOTH"},
+      {"style": "IS THIS LOVE", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "STRINGS", "lead": "BELL TONE", "arp": "PULSE LEAD"},
+      {"style": "BROKEN WINGS", "kit": "TIGHT KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "PLUCK ARP"}
+    ],
+    "esynth": [
+      {"style": "THE MODEL", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "GLASS PAD", "lead": "PLUCK ARP", "arp": "SMOOTH"},
+      {"style": "UTOPIA PULSE", "kit": "ROOM KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "STRINGS", "lead": "BELL TONE", "arp": "PULSE LEAD"},
+      {"style": "ETERNITY MACHI", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "PLUCK ARP"},
+      {"style": "PHOTOGRAPHIC", "kit": "TIGHT KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "STAB", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "ONLY YOU WARM", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "AIR PAD", "lead": "PULSE LEAD", "arp": "BELL TONE"}
+    ],
+    "urban": [
+      {"style": "STAY HIGH DARK", "kit": "TIGHT KIT", "bass": "SUB ROUND", "chord": "STAB", "pad": "GLASS PAD", "lead": "BELL TONE", "arp": "SAW LEAD"},
+      {"style": "SYRUP CRAWL", "kit": "SOFT KIT", "bass": "ACID BASS", "chord": "STRINGS", "pad": "STRINGS", "lead": "SMOOTH", "arp": "SOFT TRI"},
+      {"style": "T-SHIRT TRAP", "kit": "CLICK KIT", "bass": "PLUCK BASS", "chord": "AIR PAD", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "BELL TONE"},
+      {"style": "THIS DJ GLIDE", "kit": "ROOM KIT", "bass": "PULSE BASS", "chord": "WARM PAD", "pad": "STAB", "lead": "PULSE LEAD", "arp": "PLUCK ARP"},
+      {"style": "DONT SAVE BOUN", "kit": "SOFT KIT", "bass": "SAW BASS", "chord": "GLASS PAD", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "SMOOTH"}
+    ],
+    "country": [
+      {"style": "SUSPICIOUS SWA", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "PULSE LEAD"},
+      {"style": "HOT DOG SHUFFL", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "AIR PAD", "pad": "STAB", "lead": "SAW LEAD", "arp": "PLUCK ARP"},
+      {"style": "CHATTAHOOCHEE", "kit": "TIGHT KIT", "bass": "SAW BASS", "chord": "WARM PAD", "pad": "AIR PAD", "lead": "PULSE LEAD", "arp": "SMOOTH"},
+      {"style": "CARRYING LOVE", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "GLASS PAD", "pad": "GLASS PAD", "lead": "SOFT TRI", "arp": "BELL TONE"},
+      {"style": "TEXAS WOMEN", "kit": "CLICK KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "STRINGS", "lead": "PLUCK ARP", "arp": "SAW LEAD"}
+    ],
+    "psych": [
+      {"style": "LIGHT MY FIRE", "kit": "ROOM KIT", "bass": "PLUCK BASS", "chord": "STRINGS", "pad": "WARM PAD", "lead": "SMOOTH", "arp": "PULSE LEAD"},
+      {"style": "WHITE RABBIT", "kit": "CLICK KIT", "bass": "PULSE BASS", "chord": "AIR PAD", "pad": "STAB", "lead": "SAW LEAD", "arp": "PLUCK ARP"},
+      {"style": "ACROSS UNIVERS", "kit": "TIGHT KIT", "bass": "SAW BASS", "chord": "WARM PAD", "pad": "AIR PAD", "lead": "PULSE LEAD", "arp": "SMOOTH"},
+      {"style": "GOD ONLY KNOWS", "kit": "SOFT KIT", "bass": "SUB ROUND", "chord": "GLASS PAD", "pad": "GLASS PAD", "lead": "SOFT TRI", "arp": "BELL TONE"},
+      {"style": "THE END DRONE", "kit": "CLICK KIT", "bass": "ACID BASS", "chord": "STAB", "pad": "STRINGS", "lead": "PLUCK ARP", "arp": "SAW LEAD"}
+    ],
+    "freestyle": [
+      {"style": "DIAMOND GIRL", "kit": "TIGHT KIT", "bass": "PULSE BASS", "chord": "STAB", "pad": "WARM PAD", "lead": "SAW LEAD", "arp": "SOFT TRI"},
+      {"style": "SPRING LOVE", "kit": "SOFT KIT", "bass": "SAW BASS", "chord": "STRINGS", "pad": "STAB", "lead": "PULSE LEAD", "arp": "BELL TONE"},
+      {"style": "PARTY YOUR BOD", "kit": "CLICK KIT", "bass": "SUB ROUND", "chord": "AIR PAD", "pad": "AIR PAD", "lead": "SOFT TRI", "arp": "SAW LEAD"},
+      {"style": "IT TAKES TWO", "kit": "ROOM KIT", "bass": "ACID BASS", "chord": "WARM PAD", "pad": "GLASS PAD", "lead": "PLUCK ARP", "arp": "SMOOTH"},
+      {"style": "BEGINNING END", "kit": "SOFT KIT", "bass": "PLUCK BASS", "chord": "GLASS PAD", "pad": "STRINGS", "lead": "BELL TONE", "arp": "PULSE LEAD"}
+    ]
+  }
+}

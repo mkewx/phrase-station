@@ -1,0 +1,15 @@
+{
+  "name": "phrase-station",
+  "version": "24.0.0",
+  "private": true,
+  "description": "Phrase Station (browser MIDI phrase arranger) and The Jason Lee QY64 (Commodore 64 companion), built from one set of style files",
+  "scripts": {
+    "build": "node tools/build-web.js && node tools/check.js",
+    "check": "node tools/check.js",
+    "table": "node tools/check.js --table",
+    "c64:styles": "node c64/build-styles.js",
+    "c64:prg": "bash c64/build.sh",
+    "c64": "node tools/build-web.js && node c64/build-styles.js && bash c64/build.sh",
+    "all": "npm run build && node c64/build-styles.js && bash c64/build.sh"
+  }
+}
