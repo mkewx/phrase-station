@@ -34,3 +34,7 @@ The code is `parseSketch` and `applySketch` in `web/engine.html`, just above the
 ## Changing the format
 
 The widget builds these links, so a change here can break it. Add new parts rather than changing old ones. If a part ever has to mean something else, use `sketch=2` and keep reading version 1.
+
+## The widget
+
+The iPhone widget's code is in `widget/` (`widget.js`, `widget.json`). Its list of categories, styles, tempos and starting chords (`CATS` at the top of `widget.js`) is a copy taken from `web/styles/` on 20 December 2026. When a category is re-authored, the widget keeps the old starting chords and tempo until that list is updated and the widget is rebuilt in a claude.ai chat with the iphone-widget-builder skill. The sketch link still works either way: Phrase Station plays whatever chords the link carries, with the style's current drums, bass and parts.
